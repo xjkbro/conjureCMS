@@ -1,7 +1,7 @@
 import AuthenticatedLayout from "@/Layouts/AuthenticatedLayout";
 import { Head, router, useForm, usePage } from "@inertiajs/react";
 import { useEffect, useState } from "react";
-import { Button } from "@/shadcn/ui/button";
+import { Button } from "@/Components/ui/button";
 import {
     AlertDialog,
     AlertDialogAction,
@@ -12,22 +12,20 @@ import {
     AlertDialogHeader,
     AlertDialogTitle,
     AlertDialogTrigger,
-} from "@/shadcn/ui/alert-dialog";
-import { Label } from "@/shadcn/ui/label";
-import { Textarea } from "@/shadcn/ui/textarea";
-import { Input } from "@/shadcn/ui/input";
-import { useToast } from "@/shadcn/ui/use-toast";
+} from "@/Components/ui/alert-dialog";
+import { Label } from "@/Components/ui/label";
+import { Textarea } from "@/Components/ui/textarea";
+import { Input } from "@/Components/ui/input";
+import { useToast } from "@/Components/ui/use-toast";
 import {
     Select,
     SelectContent,
     SelectItem,
     SelectTrigger,
     SelectValue,
-} from "@/shadcn/ui/select";
+} from "@/Components/ui/select";
 import { DataTable } from "@/Components/DataTable";
 import { ArrowUpDown, MoreHorizontal } from "lucide-react";
-import { set } from "react-hook-form";
-import Checkbox from "@/Components/Checkbox";
 
 const headerTag = (column, title) => (
     <Button

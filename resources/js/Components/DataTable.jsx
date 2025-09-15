@@ -1,5 +1,3 @@
-"use client";
-
 import {
     flexRender,
     getCoreRowModel,
@@ -15,9 +13,9 @@ import {
     TableHead,
     TableHeader,
     TableRow,
-} from "@/shadcn/ui/table";
+} from "@/Components/ui/table";
 import { useState } from "react";
-import { Button } from "@/shadcn/ui/button";
+import { Button } from "@/Components/ui/button";
 
 export function DataTable({ columns, data }) {
     const [sorting, setSorting] = useState([]);

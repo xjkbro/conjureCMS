@@ -5,8 +5,8 @@ import {
   ToastProvider,
   ToastTitle,
   ToastViewport,
-} from "@/shadcn/ui/toast"
-import { useToast } from "@/shadcn/ui/use-toast"
+} from "@/Components/ui/toast"
+import { useToast } from "@/Components/ui/use-toast"
 
 export function Toaster() {
   const { toasts } = useToast()

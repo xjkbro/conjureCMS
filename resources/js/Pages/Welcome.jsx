@@ -1,4 +1,4 @@
-import { Button } from "@/shadcn/ui/button";
+import { Button } from "@/Components/ui/button";
 import {
     Sheet,
     SheetContent,
@@ -6,7 +6,7 @@ import {
     SheetHeader,
     SheetTitle,
     SheetTrigger,
-} from "@/shadcn/ui/sheet";
+} from "@/Components/ui/sheet";
 
 import { Link, Head } from "@inertiajs/react";
 

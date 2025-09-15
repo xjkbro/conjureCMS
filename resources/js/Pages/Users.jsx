@@ -9,8 +9,8 @@ import {
     TableHead,
     TableHeader,
     TableRow,
-} from "@/shadcn/ui/table";
-import { Button } from "@/shadcn/ui/button";
+} from "@/Components/ui/table";
+import { Button } from "@/Components/ui/button";
 import {
     AlertDialog,
     AlertDialogAction,
@@ -21,19 +21,18 @@ import {
     AlertDialogHeader,
     AlertDialogTitle,
     AlertDialogTrigger,
-} from "@/shadcn/ui/alert-dialog";
-import { Label } from "@/shadcn/ui/label";
-import { Textarea } from "@/shadcn/ui/textarea";
-import { Input } from "@/shadcn/ui/input";
-import { useToast } from "@/shadcn/ui/use-toast";
+} from "@/Components/ui/alert-dialog";
+import { Label } from "@/Components/ui/label";
+import { Textarea } from "@/Components/ui/textarea";
+import { Input } from "@/Components/ui/input";
+import { useToast } from "@/Components/ui/use-toast";
 import {
     Select,
     SelectContent,
     SelectItem,
     SelectTrigger,
     SelectValue,
-} from "@/shadcn/ui/select";
-import { parse } from "postcss";
+} from "@/Components/ui/select";
 
 export default function Users(props) {
     const { auth, users } = props;
